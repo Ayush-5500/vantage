@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.vantage">
+  <!-- Camera only. No internet permission: the app cannot send anything anywhere. -->
+  <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <application android:label="Vantage" android:icon="@drawable/icon" android:allowBackup="false" android:largeHeap="true" android:extractNativeLibs="true"
+      android:theme="@style/Vantage">
+    <activity android:name=".Main" android:exported="true" android:screenOrientation="portrait">
+      <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+    </activity>
+  </application>
+</manifest>
