@@ -17,7 +17,7 @@ No account · No internet permission · Android 11 or newer (64-bit ARM)
 </tr>
 </table>
 
-<sub>Screenshots are from the Android emulator, looking at a sample landscape photo (<a href="screenshots/CREDITS.md">credit</a>).</sub>
+<sub>Screenshots are from the Android emulator, looking at sample landscape photos (<a href="screenshots/CREDITS.md">credit</a>).</sub>
 
 </div>
 
